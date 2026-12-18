@@ -33,7 +33,7 @@ Building scalable backend applications, developing RESTful APIs, and solving pro
 <a href="https://leetcode.com/u/thesiddhhh/">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
-<a href="https://portfolio-siddhardha.vercel.app/">
+<a href="https://siddhardha-personal-portfolio.vercel.app">
 <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
