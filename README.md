@@ -143,5 +143,5 @@ Coding Interview Preparation Platform.
 </tr>
 </table>
 
-<img src="https://komarev.com/ghpvc/?username=thesiddhh&label=Profile+Views&color=58A6FF&style=for-the-badge"/>
+<center><img src="https://komarev.com/ghpvc/?username=thesiddhh&label=Profile+Views&color=58A6FF&style=for-the-badge"/></center>
 </p>
