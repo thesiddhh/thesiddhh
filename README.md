@@ -7,7 +7,7 @@
 
 <h1>👋 Hello, I'm Siddhardha</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=35&pause=1000&color=FFFFFF&center=true&vCenter=true&width=450&lines=Java+Backend+Developer;Spring+Boot+Developer;Forward+Deployed+Engineer" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=32&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&lines=Java+Backend+Developer;Spring+Boot+Developer;Forward+Deployed+Engineer" alt="Typing SVG"/>
 
 ### Java Backend Developer • Spring Boot • Forward Deployed Engineer
 
@@ -79,14 +79,69 @@ Building scalable backend applications, developing RESTful APIs, and solving pro
 
 ---
 
-# 📊 GitHub Analytics
 
-<p align="center">
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=thesiddhh&theme=tokyo-night&hide_border=true"/>
-</p>
+<!-- FEATURED PROJECTS -->
 
----
+<h1 align="center">🚀 Featured Projects</h1>
 
-<p align="center">
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+
+<h3>🏫 EduIN ERP</h3>
+
+Enterprise College Management System.
+
+- RESTful backend APIs
+- JWT authentication & RBAC
+- Redis caching and rate limiting
+- Academic and administrative workflows
+
+<b>Stack:</b> Java, Spring Boot, Spring Security, Hibernate, MySQL, Redis
+
+</td>
+<td width="50%" valign="top">
+
+<h3>👨‍💻 FaceAttend Pro</h3>
+
+Facial Recognition Attendance System.
+
+- Face detection using OpenCV
+- HOG/LBP feature extraction
+- Cosine similarity matching
+- Automated attendance marking
+
+<b>Stack:</b> Python, Flask, OpenCV, SQLAlchemy, MySQL
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>📚 DSA Sheet</h3>
+
+Coding Interview Preparation Platform.
+
+- Categorized coding problems
+- Topic-wise practice sheets
+- Structured preparation roadmaps
+
+<b>Stack:</b> HTML, CSS, JavaScript, Vercel
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🧠 Currently Exploring</h3>
+
+- Low-Level Design (LLD)
+- High-Level Design (HLD)
+- Distributed Systems
+- Microservices Architecture
+- Advanced Java & Spring Boot
+
+</td>
+</tr>
+</table>
+
 <img src="https://komarev.com/ghpvc/?username=thesiddhh&label=Profile+Views&color=58A6FF&style=for-the-badge"/>
 </p>
