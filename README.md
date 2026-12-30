@@ -7,9 +7,9 @@
 
 <h1>👋 Hello, I'm Siddhardha</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=35&pause=1000&color=FFFFFF&center=true&vCenter=true&width=450&lines=Java+Backend+Developer;Spring+Boot+Developer;C%2B%2B+Programmer" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=35&pause=1000&color=FFFFFF&center=true&vCenter=true&width=450&lines=Java+Backend+Developer;Spring+Boot+Developer;Forward+Deployed+Engineer" alt="Typing SVG"/>
 
-### Java Backend Developer • Spring Boot • C++ Programmer
+### Java Backend Developer • Spring Boot • Forward Deployed Engineer
 
 Building scalable backend applications, developing RESTful APIs, and solving problems through Data Structures & Algorithms.
 
